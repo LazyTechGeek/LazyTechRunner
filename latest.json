@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 111,
-  "versionName": "1.111",
-  "notes": "Weight graph: tap or slide to see an earlier entry in the headline",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.111/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.111/LazyTechRunner-watch.apk"
+  "versionCode": 113,
+  "versionName": "1.113",
+  "notes": "Fix ime import",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.113/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.113/LazyTechRunner-watch.apk"
 }
