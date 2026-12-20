@@ -84,11 +84,23 @@ The card at the top of Reports graphs your weight from the weigh-ins you enter i
 
 ### AI integration (optional)
 
-In **Settings → AI integration** you can add your own Claude or OpenAI API key. You then get an **AI summary** button on the Weight and trends card. The summary appears in the app, and **Read aloud** reads it out. There's also a free **Local summary**, worked out on your phone with nothing sent anywhere.
+In **Settings → AI integration** you can add your own Claude or OpenAI API key. You then get an **AI summary** button on the Weight and trends card. The summary appears in the app, and **Read aloud** reads it out. Choose **Weekly report** for a personal-trainer style review of the last 7 days: activity, weight and, if you log it, food, with suggestions for next week. There's also a free **Local summary**, worked out on your phone with nothing sent anywhere.
 
 - Your provider charges your own account a small amount for each summary.
 - The key is stored encrypted on your phone only.
 - Without a key, the app sends nothing anywhere, and Copy prompt still works.
+
+## Food
+
+The **Food** tile on the home screen is a food diary for calories, protein, carbs and fat. It's kept on your phone only.
+
+- Tap **+** on a meal to add food:
+  - **Scan barcode** looks the product up in [Open Food Facts](https://world.openfoodfacts.org), a free food database. Pick how many grams you had. Foods you've had before come up straight away.
+  - **Take photo** or **Choose from gallery** (up to 3 photos, plus an optional note like "large portion") asks the AI to estimate what's on the plate. You can untick or change items before they're added. This needs your own AI key (see AI integration below), and photo estimates can be well off, so check them.
+  - **Type it in** from the label. It's remembered for next time.
+- Tap an item to change the amount or delete it.
+- A day counts as **logged** once it has at least two of breakfast, lunch and dinner, or you tap **Done for this day**. A day with nothing logged shows a **?** and counts as **unknown**, not zero, so a forgotten day can't make your week look better than it was. The week is judged on logged days only, and says "Not enough logged to tell" if fewer than about 4 in 7 are logged.
+- Set your daily food targets in **Settings → Profile**.
 
 ## Settings
 
