@@ -99,6 +99,7 @@ The **Food** tile on the home screen is a food diary for calories, protein, carb
   - **Take photo** or **Choose from gallery** (up to 3 photos, plus an optional note like "large portion") asks the AI to estimate what's on the plate. You can untick or change items before they're added. This needs your own AI key (see AI integration below), and photo estimates can be well off, so check them.
   - **Type it in** from the label. It's remembered for next time.
 - Tap an item to change the amount or delete it.
+- **Food inspector** (top of the Food page) lets you check something before you eat it. Scan the barcode or take a photo to see its calories, protein, carbs and fat (plus sugar, salt and ingredients for scanned products), and what it would do to your day. Then tap **I'm having it** to add it, or **Not having it**. Nothing is saved unless you add it.
 - A day counts as **logged** once it has at least two of breakfast, lunch and dinner, or you tap **Done for this day**. A day with nothing logged shows a **?** and counts as **unknown**, not zero, so a forgotten day can't make your week look better than it was. The week is judged on logged days only, and says "Not enough logged to tell" if fewer than about 4 in 7 are logged.
 - Set your daily food targets in **Settings → Profile**.
 
