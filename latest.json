@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 113,
-  "versionName": "1.113",
-  "notes": "Fix ime import",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.113/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.113/LazyTechRunner-watch.apk"
+  "versionCode": 114,
+  "versionName": "1.114",
+  "notes": "Food log: barcode, photo and typed foods, macros, logged days; AI weekly report",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.114/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.114/LazyTechRunner-watch.apk"
 }
