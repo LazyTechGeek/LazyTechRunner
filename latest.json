@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 119,
-  "versionName": "1.119",
-  "notes": "Food: one-tap add with Undo, portions instead of grams",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.119/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.119/LazyTechRunner-watch.apk"
+  "versionCode": 120,
+  "versionName": "1.120",
+  "notes": "Food: day and week overview, remove Done for this day",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.120/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.120/LazyTechRunner-watch.apk"
 }
