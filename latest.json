@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 117,
-  "versionName": "1.117",
-  "notes": "Developer: Simulate meals with a separate practice food log",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.117/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.117/LazyTechRunner-watch.apk"
+  "versionCode": 118,
+  "versionName": "1.118",
+  "notes": "Experimental glucose: LibreLinkUp sync, insulin logging, meal history",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.118/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.118/LazyTechRunner-watch.apk"
 }
