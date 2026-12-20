@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 116,
-  "versionName": "1.116",
-  "notes": "Food: basket, numbered items in photos, Experimental settings",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.116/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.116/LazyTechRunner-watch.apk"
+  "versionCode": 117,
+  "versionName": "1.117",
+  "notes": "Developer: Simulate meals with a separate practice food log",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.117/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.117/LazyTechRunner-watch.apk"
 }
