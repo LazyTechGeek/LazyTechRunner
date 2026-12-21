@@ -99,6 +99,8 @@ The **Food** tile on the home screen is a food diary for calories, protein, carb
   - **Take photo** or **Choose from gallery** (up to 3 photos, plus an optional note like "large portion") asks the AI to estimate what's on the plate. You can untick or change items before they're added. This needs your own AI key (see AI integration below), and photo estimates can be well off, so check them.
   - **Type it in** from the label. It's remembered for next time.
 - One tap adds an item to the meal. You then see what's been added, with **Undo**, and can add another or tap **Done**. Scanned foods show portions with − and +, and **Change grams** if you want exact weights.
+- Photo results show the total calories first, with a likely range (for example "somewhere between 470 and 620"). Choose **Low**, **Middle** or **High** to decide which end to log; it remembers your choice. Packets in a photo use the calories printed on them, or the product's values from Open Food Facts, and are marked in green.
+- The week overview shows how much of your week came from AI photo estimates, and the rough range that gives your weekly total.
 - One photo can have several items in it, such as a few snacks laid out on a table. Each item the AI finds gets a numbered circle on the photo. Tap a circle, or untick it in the list, to leave out anything that isn't yours.
 - Tap an item to change the amount or delete it.
 - **See day and week overview** breaks the day down (where the calories came from, each meal, the biggest items) and shows the week as a bar per day with your averages.
