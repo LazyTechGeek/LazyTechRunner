@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 122,
-  "versionName": "1.122",
-  "notes": "Food photos: ranges, Low/Middle/High, packet lookups; AI share in week overview",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.122/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.122/LazyTechRunner-watch.apk"
+  "versionCode": 123,
+  "versionName": "1.123",
+  "notes": "Food: edit and remember correct numbers for a product",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.123/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.123/LazyTechRunner-watch.apk"
 }
