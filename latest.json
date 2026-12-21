@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 120,
-  "versionName": "1.120",
-  "notes": "Food: day and week overview, remove Done for this day",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.120/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.120/LazyTechRunner-watch.apk"
+  "versionCode": 121,
+  "versionName": "1.121",
+  "notes": "Food photos: calories at the top, tidier item names",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.121/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.121/LazyTechRunner-watch.apk"
 }
