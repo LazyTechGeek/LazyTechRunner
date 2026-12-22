@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 144,
-  "versionName": "1.144",
-  "notes": "Add weight trends illustration",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.144/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.144/LazyTechRunner-watch.apk"
+  "versionCode": 146,
+  "versionName": "1.146",
+  "notes": "Trends: missing size import",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.146/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.146/LazyTechRunner-watch.apk"
 }
