@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 146,
-  "versionName": "1.146",
-  "notes": "Trends: missing size import",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.146/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.146/LazyTechRunner-watch.apk"
+  "versionCode": 147,
+  "versionName": "1.147",
+  "notes": "Icon: runner only; shorter tile subtitles",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.147/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.147/LazyTechRunner-watch.apk"
 }
