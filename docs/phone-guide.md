@@ -94,19 +94,23 @@ In **Settings → AI integration** you can add your own Claude or OpenAI API key
 
 The **Food** tile on the home screen is a food diary for calories, protein, carbs and fat. It's kept on your phone only.
 
-- Tap **+** on a meal to add food:
+- Tap **Add food**. There's no breakfast, lunch or dinner to pick: each item is logged with the time you ate it, and the day sorts itself into **morning**, **afternoon**, **evening** and **late**.
+- **Eaten** at the top is "Now" unless you change it: tap **30 min ago**, **1 hr ago**, **2 hrs ago**, or **Change** for any day and time (handy if you scan a wrapper later).
+- Ways to add:
   - **Scan barcode** looks the product up in [Open Food Facts](https://world.openfoodfacts.org), a free food database. Pick how many grams you had. Foods you've had before come up straight away.
   - **Take photo** or **Choose from gallery** (up to 3 photos, plus an optional note like "large portion") asks the AI to estimate what's on the plate. You can untick or change items before they're added. This needs your own AI key (see AI integration below), and photo estimates can be well off, so check them.
+  - For a packet, photograph the **nutrition label**. The AI copies the label's figures exactly instead of guessing. Take the front and the label together and they count as one item. It's logged as the whole pack (use − and + for less or more) and saved to **My foods**.
   - **Type it in** from the label. It's remembered for next time.
-- One tap adds an item to the meal. You then see what's been added, with **Undo**, and can add another or tap **Done**. Scanned foods show portions with − and +, and **Change grams** if you want exact weights.
+- One tap adds an item. You then see what's been added, with **Undo**, and can add another or tap **Done**. Scanned foods show portions with − and +, and **Change grams** if you want exact weights.
 - Photo results show the total calories first, with a likely range (for example "somewhere between 470 and 620"). Choose **Low**, **Middle** or **High** to decide which end to log; it remembers your choice. Packets in a photo use the calories printed on them, or the product's values from Open Food Facts, and are marked in green.
 - The week overview shows how much of your week came from AI photo estimates, and the rough range that gives your weekly total.
 - One photo can have several items in it, such as a few snacks laid out on a table. Each item the AI finds gets a numbered circle on the photo. Tap a circle, or untick it in the list, to leave out anything that isn't yours.
-- Tap an item to change the amount or delete it.
+- Tap an item to change the amount or the time, or delete it.
 - If a scanned product's numbers don't match the label (the food database is written by volunteers and can be out of date), tap **Edit** next to "Per 100 g", type the label's figures and **Save correct values**. That product then always uses your numbers.
-- **See day and week overview** breaks the day down (where the calories came from, each meal, the biggest items) and shows the week as a bar per day with your averages.
+- **My foods** (bottom of the Food page) lists every food you've scanned, photographed from the label or typed in. Tap one to fix its calories, protein, carbs, fat or usual portion, or delete it. Food you've already logged doesn't change.
+- **See day and week overview** breaks the day down (where the calories came from, the time of day, the biggest items) and shows the week as a bar per day with your averages and when in the day most of your calories went in.
 - **Food inspector** (top of the Food page) lets you check something before you eat it. Scan the barcode or take a photo to see its calories, protein, carbs and fat (plus sugar, salt and ingredients for scanned products), and what it would do to your day. Then tap **I'm having it** to add it, or **Not having it**. Nothing is saved unless you add it.
-- A day counts as **logged** once it has at least two of breakfast, lunch and dinner. A day with nothing logged shows a **?** and counts as **unknown**, not zero, so a forgotten day can't make your week look better than it was. The week is judged on logged days only, and says "Not enough logged to tell" if fewer than about 4 in 7 are logged.
+- A day counts as **logged** once it has food in at least two parts of the day. A day with nothing logged shows a **?** and counts as **unknown**, not zero, so a forgotten day can't make your week look better than it was. The week is judged on logged days only, and says "Not enough logged to tell" if fewer than about 4 in 7 are logged.
 - Set your daily food targets in **Settings → Profile**.
 
 ## Settings
