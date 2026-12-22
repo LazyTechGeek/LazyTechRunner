@@ -111,7 +111,11 @@ The **Food** tile on the home screen is a food diary for calories, protein, carb
 - **See day and week overview** breaks the day down (where the calories came from, the time of day, the biggest items) and shows the week as a bar per day with your averages and when in the day most of your calories went in.
 - **Food inspector** (top of the Food page) lets you check something before you eat it. Scan the barcode or take a photo to see its calories, protein, carbs and fat (plus sugar, salt and ingredients for scanned products), and what it would do to your day. Then tap **I'm having it** to add it, or **Not having it**. Nothing is saved unless you add it.
 - A day counts as **logged** once it has food in at least two parts of the day. A day with nothing logged shows a **?** and counts as **unknown**, not zero, so a forgotten day can't make your week look better than it was. The week is judged on logged days only, and says "Not enough logged to tell" if fewer than about 4 in 7 are logged.
-- Set your daily food targets in **Settings → Profile**.
+- Your calories work as a **weekly budget**: your daily figure × 7, starting on the day you choose (**Budget week starts on** in Settings → Profile, Monday by default). The **This week's budget** card shows what you've eaten, what's left and today's figure.
+  - Eat over on some days and the rest of the week's daily figure drops to make up for it, but never below 1,000 a day. If that isn't enough, it tells you the week will end over, rather than telling you to starve.
+  - Eat under and your daily figure stays the same. The spare builds up as a **Reserve**, ready for a meal out or a treat at the weekend.
+  - A day you didn't log counts at your normal figure, not zero.
+- Set your daily food targets in **Settings → Profile**. Add your sex, height, how active you are, your goal weight and how much you want to lose a week, and **Your calories** works out a daily figure for you (tap **Use … a day**). It's an estimate, so adjust it if your weight isn't moving after a few weeks.
 
 ## Settings
 
