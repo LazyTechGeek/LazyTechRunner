@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 134,
-  "versionName": "1.134",
-  "notes": "Refine run tile with staggered speed lines",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.134/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.134/LazyTechRunner-watch.apk"
+  "versionCode": 135,
+  "versionName": "1.135",
+  "notes": "Move run tile speed lines away from shoe",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.135/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.135/LazyTechRunner-watch.apk"
 }
