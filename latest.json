@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 131,
-  "versionName": "1.131",
-  "notes": "Add Lazy Tech Runner app icon",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.131/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.131/LazyTechRunner-watch.apk"
+  "versionCode": 133,
+  "versionName": "1.133",
+  "notes": "Improve run tile motion streaks",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.133/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.133/LazyTechRunner-watch.apk"
 }
