@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 140,
-  "versionName": "1.140",
-  "notes": "Add reports tile illustration",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.140/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.140/LazyTechRunner-watch.apk"
+  "versionCode": 141,
+  "versionName": "1.141",
+  "notes": "Add heart rate tile illustration",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.141/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.141/LazyTechRunner-watch.apk"
 }
