@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 129,
-  "versionName": "1.129",
-  "notes": "Profile: fix Sex default hiding Your calories; saves use the latest profile",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.129/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.129/LazyTechRunner-watch.apk"
+  "versionCode": 130,
+  "versionName": "1.130",
+  "notes": "Profile: clear sections, ticks on details that are set",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.130/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.130/LazyTechRunner-watch.apk"
 }
