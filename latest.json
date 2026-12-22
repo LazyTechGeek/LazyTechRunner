@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 137,
-  "versionName": "1.137",
-  "notes": "Add race tile illustration",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.137/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.137/LazyTechRunner-watch.apk"
+  "versionCode": 139,
+  "versionName": "1.139",
+  "notes": "Add food tile illustration",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.139/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.139/LazyTechRunner-watch.apk"
 }
