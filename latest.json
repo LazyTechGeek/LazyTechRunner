@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 130,
-  "versionName": "1.130",
-  "notes": "Profile: clear sections, ticks on details that are set",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.130/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.130/LazyTechRunner-watch.apk"
+  "versionCode": 132,
+  "versionName": "1.132",
+  "notes": "Add Lazy Tech Runner run tile illustration",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.132/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.132/LazyTechRunner-watch.apk"
 }
