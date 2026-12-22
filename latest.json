@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 125,
-  "versionName": "1.125",
-  "notes": "Food: fix overload clash in adding",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.125/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.125/LazyTechRunner-watch.apk"
+  "versionCode": 126,
+  "versionName": "1.126",
+  "notes": "Food: correct a scanned product from a photo of its label",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.126/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.126/LazyTechRunner-watch.apk"
 }
