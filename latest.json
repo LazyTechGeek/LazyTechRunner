@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 123,
-  "versionName": "1.123",
-  "notes": "Food: edit and remember correct numbers for a product",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.123/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.123/LazyTechRunner-watch.apk"
+  "versionCode": 125,
+  "versionName": "1.125",
+  "notes": "Food: fix overload clash in adding",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.125/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.125/LazyTechRunner-watch.apk"
 }
