@@ -1,8 +1,8 @@
 {
   "app": "lazy-tech-runner",
-  "versionCode": 142,
-  "versionName": "1.142",
-  "notes": "Add empty food illustration",
-  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.142/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.142/LazyTechRunner-watch.apk"
+  "versionCode": 143,
+  "versionName": "1.143",
+  "notes": "Add empty activities illustration",
+  "phoneApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.143/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/LazyTechGeek/LazyTechRunner/releases/download/v1.143/LazyTechRunner-watch.apk"
 }
